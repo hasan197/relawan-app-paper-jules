@@ -36,7 +36,7 @@ class _SplashScreenState extends State<SplashScreen> {
               </svg>''',
               width: 112,
               height: 112,
-              color: const Color(0xFF1E5631),
+              colorFilter: const ColorFilter.mode(Color(0xFF1E5631), BlendMode.srcIn),
             ),
             const SizedBox(height: 16),
             Text(

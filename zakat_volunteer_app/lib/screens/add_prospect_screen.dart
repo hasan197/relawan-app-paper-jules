@@ -93,13 +93,13 @@ class AddProspectScreen extends StatelessWidget {
           keyboardType: TextInputType.phone,
           decoration: InputDecoration(
             hintText: '81234567890',
-            prefixIcon: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 12.0),
+            prefixIcon: const Padding(
+              padding: EdgeInsets.symmetric(horizontal: 12.0),
               child: Row(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  const Text('+62', style: TextStyle(fontSize: 16)),
-                  const SizedBox(width: 8),
+                  Text('+62', style: TextStyle(fontSize: 16)),
+                  SizedBox(width: 8),
                 ],
               ),
             ),

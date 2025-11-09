@@ -20,7 +20,7 @@ class RegistrationSuccessScreen extends StatelessWidget {
                 height: 128,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: const Color(0xFF4B91E2).withOpacity(0.1),
+                  color: const Color(0xFF4B91E2).withAlpha(25), // ~10% opacity
                 ),
                 child: const Icon(
                   Icons.task_alt,

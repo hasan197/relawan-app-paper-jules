@@ -103,11 +103,11 @@ class ProspectDetailScreen extends StatelessWidget {
     return _buildCard(
       title: 'Detail Kontak',
       child: Column(
-        children: const [
+        children: [
           _buildDetailRow(Icons.phone, '+62 812 3456 7890', 'Ponsel'),
-          SizedBox(height: 16),
+          const SizedBox(height: 16),
           _buildDetailRow(Icons.email, 'ahmad.zaky@example.com', 'Email'),
-           SizedBox(height: 16),
+           const SizedBox(height: 16),
           _buildDetailRow(Icons.person_pin, 'Sumber: Rekomendasi dari Fulan', 'Sumber Prospek'),
         ],
       ),
